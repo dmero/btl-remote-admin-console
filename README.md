@@ -2,6 +2,8 @@
 
 A WPF remote support tool written in PowerShell, in the style of DameWare (`remoteAdminBTL.ps1`).
 
+![BTL Remote Administration Console](docs/screenshot.png)
+
 ## Features
 - Sign in with a `-sa` admin account (credentials are entered at runtime, never stored in the script)
 - RDP and session shadowing
